@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ | Mochipop</title>
+  <meta name="description" content="Player support, troubleshooting, and frequently asked questions for Mochipop.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #4e3a78;
+      --soft: #5f4d88;
+      --berry: #cf2a72;
+      --berry-l: #ff6fa8;
+      --card: rgba(255, 255, 255, 0.95);
+      --edge: #e2d6fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font: 500 16px/1.65 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(175deg, #ffe2f1 0%, #f0e7ff 52%, #d8f2ff 100%);
+    }
+    header, main, footer { width: 100%; max-width: 780px; margin: 0 auto; padding: 0 20px; }
+    header { padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { font-size: 24px; font-weight: 800; color: var(--berry); text-decoration: none; }
+    nav ul { list-style: none; display: flex; gap: 12px; margin: 0; padding: 0; }
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1.5px solid #fff;
+    }
+    nav a:hover, nav a:focus-visible { background: #fff; color: var(--berry); }
+    a:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+    main { padding-top: 24px; padding-bottom: 48px; }
+    article {
+      background: var(--card);
+      border: 2.5px solid #fff;
+      border-radius: 26px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 30px rgba(78, 58, 120, 0.1);
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.15; color: var(--berry); }
+    .lead { margin: 0 0 24px; color: var(--soft); }
+    h2 { margin: 28px 0 12px; font-size: 21px; color: var(--ink); border-bottom: 2px solid var(--edge); padding-bottom: 6px; }
+    .faq { display: grid; gap: 12px; }
+    .qa {
+      background: #faf7ff;
+      border: 1.5px solid var(--edge);
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+    .qa h3 { margin: 0 0 6px; font-size: 17px; color: var(--ink); }
+    .qa p { margin: 0; font-size: 15px; color: var(--soft); }
+    .contact-box {
+      margin-top: 24px;
+      padding: 20px;
+      border-radius: 20px;
+      background: #fff5fa;
+      border: 2px dashed #ffc4de;
+    }
+    .contact-box p { margin: 0 0 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: 99px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(180deg, var(--berry-l), var(--berry));
+      border: 2px solid #fff;
+      box-shadow: 0 4px 10px rgba(78, 58, 120, 0.16);
+    }
+    a { color: var(--berry); font-weight: 600; }
+    footer { padding-top: 12px; padding-bottom: 32px; text-align: center; font-size: 14px; color: var(--soft); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../">Mochipop</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="./support.html" aria-current="page">Support</a></li>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>Mochipop Support</h1>
+      <p class="lead">Need help with gameplay, coins, purchases, or a bug? Check the quick answers below or send us a support request.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq">
+        <section class="qa">
+          <h3>How do I rotate pieces and plant Blooms?</h3>
+          <p>Tap any piece in the tray to rotate it clockwise (turning is always free). Drag pieces onto the board to fill any 3&times;3 square of any colors to plant a Bloom, then fill a full row or column beside a Bloom to stretch it for higher multipliers.</p>
+        </section>
+
+        <section class="qa">
+          <h3>How do lives work?</h3>
+          <p>You can hold up to 5 lives, and 1 life regenerates automatically every 15 minutes. Winning a level returns your life, and exiting before making your first move refunds both your life and any +3 Turns booster. You can also refill lives with coins or an optional rewarded video.</p>
+        </section>
+
+        <section class="qa">
+          <h3>I bought a coin pack and didn't see my coins—what should I do?</h3>
+          <p>Mochipop records every confirmed App Store transaction in a local grant ledger and retries delivery automatically. Try closing and reopening Mochipop while connected to the internet. If coins still do not appear, contact us below with your Apple order receipt date and pack size, or request a refund directly through <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">Apple's Report a Problem</a>.</p>
+        </section>
+
+        <section class="qa">
+          <h3>Audio isn't playing on my iPhone</h3>
+          <p>Mochipop respects your iPhone's physical Ring/Silent switch (or Action Button Silent Mode) and mixes politely with your background music. Make sure Silent Mode is off and both <strong>Music</strong> and <strong>Sound effects</strong> are toggled on inside Mochipop's Settings menu.</p>
+        </section>
+
+        <section class="qa">
+          <h3>How do I turn on Low Motion or manage Privacy Options?</h3>
+          <p>Tap the gear icon on the map or inside any level to open <strong>Settings</strong>. From there you can toggle Music, Sound effects, Haptics, and Low Motion, view the full How to Play guide, or update your regional ad consent under Privacy Options (where applicable).</p>
+        </section>
+      </div>
+
+      <h2>Contact Support</h2>
+      <div class="contact-box">
+        <p>
+          Found a bug or need direct help? Submit a support ticket on our public support tracker and include your iPhone model, iOS version, and level number so we can help quickly.
+        </p>
+        <a class="btn" href="https://github.com/amaryland87/amaryland87.github.io/issues/new?title=Mochipop%20Support%3A%20" rel="noopener noreferrer">Submit a Support Request</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sometimes Functional &middot; <a href="./privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
